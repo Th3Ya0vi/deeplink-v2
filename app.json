@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Phantom Deeplink Demo",
+    "slug": "phantom-deeplink-demo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "icon": "./assets/logo.svg",
+    "description": "Modern Phantom wallet integration demo showcasing deeplink authentication and transaction signing",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "splash": {
+      "image": "./assets/logo.svg",
+      "resizeMode": "contain",
+      "backgroundColor": "#fffdf8"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.phantom.deeplinkdemo"
+    },
+    "android": {
+      "package": "com.phantom.deeplinkdemo"
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/logo.svg"
+    },
+    "scheme": "phantom-deeplink-demo",
+    "plugins": [
+      "expo-router"
+    ]
+  }
+}
